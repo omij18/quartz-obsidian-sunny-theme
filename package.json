@@ -1,0 +1,69 @@
+{
+  "name": "quartz-obsidian-sunny-theme",
+  "version": "0.1.0",
+  "description": "A Sunny editorial theme for Quartz 5",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/omij18/quartz-obsidian-sunny-theme.git"
+  },
+  "keywords": [
+    "quartz",
+    "quartz-plugin",
+    "quartz-theme",
+    "obsidian",
+    "theme",
+    "editorial"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "templates",
+    "docs"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm run build"
+  },
+  "dependencies": {
+    "@quartz-community/types": "1.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3"
+  },
+  "quartz": {
+    "name": "quartz-obsidian-sunny-editorial",
+    "displayName": "Quartz Obsidian — Sunny Editorial",
+    "category": "transformer",
+    "version": "0.1.0",
+    "quartzVersion": ">=5.0.0",
+    "dependencies": [],
+    "defaultOrder": 90,
+    "defaultEnabled": true
+  },
+  "engines": {
+    "node": ">=22",
+    "npm": ">=10.9.2"
+  },
+  "homepage": "https://github.com/omij18/quartz-obsidian-sunny-theme#readme",
+  "bugs": {
+    "url": "https://github.com/omij18/quartz-obsidian-sunny-theme/issues"
+  }
+}
